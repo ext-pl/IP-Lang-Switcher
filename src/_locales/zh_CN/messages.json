@@ -1,0 +1,198 @@
+{
+  "extName": {
+    "message": "IP Lang Switcher"
+  },
+  "extDescription": {
+    "message": "根据当前 IP 地址所在的国家(经多个服务核实)调整 Accept-Language、navigator.language(s)、Intl 以及(可选)时区。浏览器界面语言保持不变。"
+  },
+  "noResult": {
+    "message": "无结果"
+  },
+  "disabled": {
+    "message": "已停用"
+  },
+  "checking": {
+    "message": "正在检查…"
+  },
+  "sourceLabel": {
+    "message": "来源:$P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "srcManual": {
+    "message": "手动"
+  },
+  "srcAuto": {
+    "message": "自动"
+  },
+  "srcAutoPrev": {
+    "message": "自动(上次结果)"
+  },
+  "unchanged": {
+    "message": "(未更改)"
+  },
+  "lblTimezone": {
+    "message": "时区"
+  },
+  "lblThisTab": {
+    "message": "此标签页"
+  },
+  "tabNoData": {
+    "message": "无数据(请重新加载标签页)"
+  },
+  "tabStale": {
+    "message": "设置已过期 – 请重新加载"
+  },
+  "tabOk": {
+    "message": "已应用 ✓"
+  },
+  "tabNoReply": {
+    "message": "页面脚本未响应"
+  },
+  "tabEmpty": {
+    "message": "错误:语言列表为空"
+  },
+  "tabError": {
+    "message": "错误:$P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "notChecked": {
+    "message": "尚未检查"
+  },
+  "checkedAt": {
+    "message": "检查时间:$P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "thService": {
+    "message": "服务"
+  },
+  "thCountry": {
+    "message": "国家"
+  },
+  "thInfo": {
+    "message": "IP / 信息"
+  },
+  "lblEnabled": {
+    "message": "已启用(所有网站)"
+  },
+  "lblSpoofTz": {
+    "message": "匹配时区"
+  },
+  "lblCountry": {
+    "message": "国家:"
+  },
+  "optAuto": {
+    "message": "自动(根据 IP)"
+  },
+  "btnCheck": {
+    "message": "立即检查"
+  },
+  "btnReload": {
+    "message": "重新加载标签页"
+  },
+  "reasonFew": {
+    "message": "$P2$ 个服务中仅 $P1$ 个响应(至少需要 $P3$ 个)",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "reasonDisagree": {
+    "message": "各服务结果不一致:$P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "reasonDecided": {
+    "message": "$P2$ 个服务中有 $P1$ 个判定为 $P3$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "errNoCountry": {
+    "message": "响应中没有国家信息"
+  },
+  "errTimeout": {
+    "message": "超时"
+  },
+  "mullvadYes": {
+    "message": "Mullvad:是"
+  },
+  "mullvadNo": {
+    "message": "Mullvad:否"
+  },
+  "trigStart": {
+    "message": "启动"
+  },
+  "trigIp": {
+    "message": "IP 已变更"
+  },
+  "trigPeriodic": {
+    "message": "定期"
+  },
+  "trigManual": {
+    "message": "手动"
+  },
+  "tabMismatch": {
+    "message": "未应用 – 页面看到的是 $P1$、$P2$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "tabExcluded": {
+    "message": "已排除 – 此处不做任何更改"
+  },
+  "lblSiteEnabled": {
+    "message": "在 $P1$ 上启用",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "lblSiteNone": {
+    "message": "在此网站上启用(此页面不可用)"
+  },
+  "lblUiLang": {
+    "message": "界面语言:"
+  },
+  "optUiAuto": {
+    "message": "自动(浏览器语言)"
+  },
+  "tabGlobalOff": {
+    "message": "已在所有网站上停用"
+  }
+}

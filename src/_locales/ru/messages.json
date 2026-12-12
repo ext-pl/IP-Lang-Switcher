@@ -1,0 +1,198 @@
+{
+  "extName": {
+    "message": "IP Lang Switcher"
+  },
+  "extDescription": {
+    "message": "Подстраивает Accept-Language, navigator.language(s), Intl и (по желанию) часовой пояс под страну вашего текущего IP-адреса, проверяемую через несколько сервисов. Язык интерфейса браузера не меняется."
+  },
+  "noResult": {
+    "message": "Нет результата"
+  },
+  "disabled": {
+    "message": "Отключено"
+  },
+  "checking": {
+    "message": "Проверка…"
+  },
+  "sourceLabel": {
+    "message": "Источник: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "srcManual": {
+    "message": "вручную"
+  },
+  "srcAuto": {
+    "message": "автоматически"
+  },
+  "srcAutoPrev": {
+    "message": "автоматически (предыдущий результат)"
+  },
+  "unchanged": {
+    "message": "(без изменений)"
+  },
+  "lblTimezone": {
+    "message": "Часовой пояс"
+  },
+  "lblThisTab": {
+    "message": "Эта вкладка"
+  },
+  "tabNoData": {
+    "message": "нет данных (перезагрузите вкладку)"
+  },
+  "tabStale": {
+    "message": "старые настройки – перезагрузите"
+  },
+  "tabOk": {
+    "message": "применено ✓"
+  },
+  "tabNoReply": {
+    "message": "скрипт страницы не ответил"
+  },
+  "tabEmpty": {
+    "message": "ошибка: пустой список языков"
+  },
+  "tabError": {
+    "message": "ошибка: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "notChecked": {
+    "message": "Ещё не проверено"
+  },
+  "checkedAt": {
+    "message": "Проверено: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "thService": {
+    "message": "Сервис"
+  },
+  "thCountry": {
+    "message": "Страна"
+  },
+  "thInfo": {
+    "message": "IP / инфо"
+  },
+  "lblEnabled": {
+    "message": "Включено (все сайты)"
+  },
+  "lblSpoofTz": {
+    "message": "Подстраивать часовой пояс"
+  },
+  "lblCountry": {
+    "message": "Страна:"
+  },
+  "optAuto": {
+    "message": "Автоматически (по IP)"
+  },
+  "btnCheck": {
+    "message": "Проверить сейчас"
+  },
+  "btnReload": {
+    "message": "Перезагрузить вкладку"
+  },
+  "reasonFew": {
+    "message": "Ответили только $P1$ из $P2$ сервисов (мин. $P3$)",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "reasonDisagree": {
+    "message": "Сервисы расходятся: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "reasonDecided": {
+    "message": "$P1$ из $P2$ сервисов указали $P3$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "errNoCountry": {
+    "message": "в ответе нет страны"
+  },
+  "errTimeout": {
+    "message": "время ожидания истекло"
+  },
+  "mullvadYes": {
+    "message": "Mullvad: ДА"
+  },
+  "mullvadNo": {
+    "message": "Mullvad: НЕТ"
+  },
+  "trigStart": {
+    "message": "запуск"
+  },
+  "trigIp": {
+    "message": "смена IP"
+  },
+  "trigPeriodic": {
+    "message": "периодически"
+  },
+  "trigManual": {
+    "message": "вручную"
+  },
+  "tabMismatch": {
+    "message": "НЕ применено – страница видит $P1$, $P2$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "tabExcluded": {
+    "message": "исключение – здесь ничего не меняется"
+  },
+  "lblSiteEnabled": {
+    "message": "Включено на $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "lblSiteNone": {
+    "message": "Включено на этом сайте (недоступно на этой странице)"
+  },
+  "lblUiLang": {
+    "message": "Язык интерфейса:"
+  },
+  "optUiAuto": {
+    "message": "Автоматически (язык браузера)"
+  },
+  "tabGlobalOff": {
+    "message": "отключено для всех сайтов"
+  }
+}

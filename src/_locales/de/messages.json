@@ -1,0 +1,198 @@
+{
+  "extName": {
+    "message": "IP Lang Switcher"
+  },
+  "extDescription": {
+    "message": "Passt Accept-Language, navigator.language(s), Intl und (optional) die Zeitzone an das Land deiner aktuellen IP-Adresse an, geprüft über mehrere Dienste. Die Sprache der Browseroberfläche bleibt unverändert."
+  },
+  "noResult": {
+    "message": "Kein Ergebnis"
+  },
+  "disabled": {
+    "message": "Deaktiviert"
+  },
+  "checking": {
+    "message": "Wird geprüft…"
+  },
+  "sourceLabel": {
+    "message": "Quelle: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "srcManual": {
+    "message": "manuell"
+  },
+  "srcAuto": {
+    "message": "automatisch"
+  },
+  "srcAutoPrev": {
+    "message": "automatisch (vorheriges Ergebnis)"
+  },
+  "unchanged": {
+    "message": "(unverändert)"
+  },
+  "lblTimezone": {
+    "message": "Zeitzone"
+  },
+  "lblThisTab": {
+    "message": "Dieser Tab"
+  },
+  "tabNoData": {
+    "message": "keine Daten (Tab neu laden)"
+  },
+  "tabStale": {
+    "message": "alte Einstellungen – neu laden"
+  },
+  "tabOk": {
+    "message": "angewendet ✓"
+  },
+  "tabNoReply": {
+    "message": "Seitenskript hat nicht geantwortet"
+  },
+  "tabEmpty": {
+    "message": "Fehler: leere Sprachliste"
+  },
+  "tabError": {
+    "message": "Fehler: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "notChecked": {
+    "message": "Noch nicht geprüft"
+  },
+  "checkedAt": {
+    "message": "Geprüft: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "thService": {
+    "message": "Dienst"
+  },
+  "thCountry": {
+    "message": "Land"
+  },
+  "thInfo": {
+    "message": "IP / Info"
+  },
+  "lblEnabled": {
+    "message": "Aktiviert (alle Websites)"
+  },
+  "lblSpoofTz": {
+    "message": "Zeitzone anpassen"
+  },
+  "lblCountry": {
+    "message": "Land:"
+  },
+  "optAuto": {
+    "message": "Automatisch (aus IP)"
+  },
+  "btnCheck": {
+    "message": "Jetzt prüfen"
+  },
+  "btnReload": {
+    "message": "Tab neu laden"
+  },
+  "reasonFew": {
+    "message": "Nur $P1$ von $P2$ Diensten haben geantwortet (min. $P3$)",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "reasonDisagree": {
+    "message": "Dienste sind sich nicht einig: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "reasonDecided": {
+    "message": "$P1$ von $P2$ Diensten meldeten $P3$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "errNoCountry": {
+    "message": "kein Land in der Antwort"
+  },
+  "errTimeout": {
+    "message": "Zeitüberschreitung"
+  },
+  "mullvadYes": {
+    "message": "Mullvad: JA"
+  },
+  "mullvadNo": {
+    "message": "Mullvad: NEIN"
+  },
+  "trigStart": {
+    "message": "Start"
+  },
+  "trigIp": {
+    "message": "IP geändert"
+  },
+  "trigPeriodic": {
+    "message": "regelmäßig"
+  },
+  "trigManual": {
+    "message": "manuell"
+  },
+  "tabMismatch": {
+    "message": "NICHT angewendet – Seite sieht $P1$, $P2$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "tabExcluded": {
+    "message": "Ausnahme – hier wird nichts geändert"
+  },
+  "lblSiteEnabled": {
+    "message": "Aktiviert auf $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "lblSiteNone": {
+    "message": "Auf dieser Website aktiviert (auf dieser Seite nicht verfügbar)"
+  },
+  "lblUiLang": {
+    "message": "Sprache der Oberfläche:"
+  },
+  "optUiAuto": {
+    "message": "Automatisch (Browsersprache)"
+  },
+  "tabGlobalOff": {
+    "message": "für alle Websites ausgeschaltet"
+  }
+}

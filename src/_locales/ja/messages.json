@@ -1,0 +1,198 @@
+{
+  "extName": {
+    "message": "IP Lang Switcher"
+  },
+  "extDescription": {
+    "message": "Accept-Language、navigator.language(s)、Intl、および(任意で)タイムゾーンを、複数のサービスで確認した現在の IP アドレスの国に合わせます。ブラウザーの表示言語は変わりません。"
+  },
+  "noResult": {
+    "message": "結果なし"
+  },
+  "disabled": {
+    "message": "無効"
+  },
+  "checking": {
+    "message": "確認中…"
+  },
+  "sourceLabel": {
+    "message": "取得元: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "srcManual": {
+    "message": "手動"
+  },
+  "srcAuto": {
+    "message": "自動"
+  },
+  "srcAutoPrev": {
+    "message": "自動(前回の結果)"
+  },
+  "unchanged": {
+    "message": "(変更なし)"
+  },
+  "lblTimezone": {
+    "message": "タイムゾーン"
+  },
+  "lblThisTab": {
+    "message": "このタブ"
+  },
+  "tabNoData": {
+    "message": "データなし(タブを再読み込みしてください)"
+  },
+  "tabStale": {
+    "message": "古い設定 – 再読み込みしてください"
+  },
+  "tabOk": {
+    "message": "適用済み ✓"
+  },
+  "tabNoReply": {
+    "message": "ページスクリプトが応答しません"
+  },
+  "tabEmpty": {
+    "message": "エラー: 言語リストが空です"
+  },
+  "tabError": {
+    "message": "エラー: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "notChecked": {
+    "message": "未確認"
+  },
+  "checkedAt": {
+    "message": "確認日時: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "thService": {
+    "message": "サービス"
+  },
+  "thCountry": {
+    "message": "国"
+  },
+  "thInfo": {
+    "message": "IP / 情報"
+  },
+  "lblEnabled": {
+    "message": "有効(すべてのサイト)"
+  },
+  "lblSpoofTz": {
+    "message": "タイムゾーンを合わせる"
+  },
+  "lblCountry": {
+    "message": "国:"
+  },
+  "optAuto": {
+    "message": "自動(IP から)"
+  },
+  "btnCheck": {
+    "message": "今すぐ確認"
+  },
+  "btnReload": {
+    "message": "タブを再読み込み"
+  },
+  "reasonFew": {
+    "message": "応答したサービスは $P2$ 件中 $P1$ 件のみです(最低 $P3$ 件)",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "reasonDisagree": {
+    "message": "サービスの結果が一致しません: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "reasonDecided": {
+    "message": "$P2$ 件中 $P1$ 件のサービスが $P3$ と判定",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "errNoCountry": {
+    "message": "応答に国がありません"
+  },
+  "errTimeout": {
+    "message": "タイムアウト"
+  },
+  "mullvadYes": {
+    "message": "Mullvad: はい"
+  },
+  "mullvadNo": {
+    "message": "Mullvad: いいえ"
+  },
+  "trigStart": {
+    "message": "起動時"
+  },
+  "trigIp": {
+    "message": "IP の変更"
+  },
+  "trigPeriodic": {
+    "message": "定期"
+  },
+  "trigManual": {
+    "message": "手動"
+  },
+  "tabMismatch": {
+    "message": "未適用 – ページからは $P1$、$P2$ に見えます",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "tabExcluded": {
+    "message": "除外 – ここでは何も変更しません"
+  },
+  "lblSiteEnabled": {
+    "message": "$P1$ で有効",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "lblSiteNone": {
+    "message": "このサイトで有効(このページでは利用できません)"
+  },
+  "lblUiLang": {
+    "message": "表示言語:"
+  },
+  "optUiAuto": {
+    "message": "自動(ブラウザーの言語)"
+  },
+  "tabGlobalOff": {
+    "message": "すべてのサイトで無効"
+  }
+}

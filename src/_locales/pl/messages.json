@@ -1,0 +1,198 @@
+{
+  "extName": {
+    "message": "IP Lang Switcher"
+  },
+  "extDescription": {
+    "message": "Dopasowuje Accept-Language, navigator.language(s), Intl i (opcjonalnie) strefę czasową do kraju aktualnego IP, sprawdzanego w kilku serwisach. Język interfejsu przeglądarki zostaje bez zmian."
+  },
+  "noResult": {
+    "message": "Brak wyniku"
+  },
+  "disabled": {
+    "message": "Wyłączone"
+  },
+  "checking": {
+    "message": "Sprawdzam…"
+  },
+  "sourceLabel": {
+    "message": "Źródło: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "srcManual": {
+    "message": "ręcznie"
+  },
+  "srcAuto": {
+    "message": "auto"
+  },
+  "srcAutoPrev": {
+    "message": "auto (poprzedni wynik)"
+  },
+  "unchanged": {
+    "message": "(bez zmian)"
+  },
+  "lblTimezone": {
+    "message": "Strefa czasowa"
+  },
+  "lblThisTab": {
+    "message": "Ta karta"
+  },
+  "tabNoData": {
+    "message": "brak danych (przeładuj kartę)"
+  },
+  "tabStale": {
+    "message": "stara konfiguracja – przeładuj"
+  },
+  "tabOk": {
+    "message": "podmienione ✓"
+  },
+  "tabNoReply": {
+    "message": "brak odpowiedzi z page.js"
+  },
+  "tabEmpty": {
+    "message": "błąd: pusta lista języków"
+  },
+  "tabError": {
+    "message": "błąd: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "notChecked": {
+    "message": "Jeszcze nie sprawdzono"
+  },
+  "checkedAt": {
+    "message": "Sprawdzono: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "thService": {
+    "message": "Serwis"
+  },
+  "thCountry": {
+    "message": "Kraj"
+  },
+  "thInfo": {
+    "message": "IP / info"
+  },
+  "lblEnabled": {
+    "message": "Włączone (wszystkie strony)"
+  },
+  "lblSpoofTz": {
+    "message": "Dopasuj strefę czasową"
+  },
+  "lblCountry": {
+    "message": "Kraj:"
+  },
+  "optAuto": {
+    "message": "Automatycznie (z IP)"
+  },
+  "btnCheck": {
+    "message": "Sprawdź teraz"
+  },
+  "btnReload": {
+    "message": "Przeładuj kartę"
+  },
+  "reasonFew": {
+    "message": "Odpowiedziało tylko $P1$ z $P2$ serwisów (min. $P3$)",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "reasonDisagree": {
+    "message": "Serwisy się nie zgadzają: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "reasonDecided": {
+    "message": "$P1$ z $P2$ serwisów wskazało $P3$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "errNoCountry": {
+    "message": "brak kraju w odpowiedzi"
+  },
+  "errTimeout": {
+    "message": "timeout"
+  },
+  "mullvadYes": {
+    "message": "Mullvad: TAK"
+  },
+  "mullvadNo": {
+    "message": "Mullvad: NIE"
+  },
+  "trigStart": {
+    "message": "start"
+  },
+  "trigIp": {
+    "message": "zmiana IP"
+  },
+  "trigPeriodic": {
+    "message": "okresowo"
+  },
+  "trigManual": {
+    "message": "ręcznie"
+  },
+  "tabMismatch": {
+    "message": "NIE podmienione – strona widzi $P1$, $P2$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "tabExcluded": {
+    "message": "wyjątek – tu nic nie jest zmieniane"
+  },
+  "lblSiteEnabled": {
+    "message": "Włączone na $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "lblSiteNone": {
+    "message": "Włączone na tej stronie (niedostępne na tej karcie)"
+  },
+  "lblUiLang": {
+    "message": "Język interfejsu:"
+  },
+  "optUiAuto": {
+    "message": "Automatycznie (język przeglądarki)"
+  },
+  "tabGlobalOff": {
+    "message": "wyłączone dla wszystkich stron"
+  }
+}

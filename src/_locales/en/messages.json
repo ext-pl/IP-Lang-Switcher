@@ -1,0 +1,198 @@
+{
+  "extName": {
+    "message": "IP Lang Switcher"
+  },
+  "extDescription": {
+    "message": "Matches Accept-Language, navigator.language(s), Intl and (optionally) the time zone to the country of your current IP, checked on several services. The browser UI language stays unchanged."
+  },
+  "noResult": {
+    "message": "No result"
+  },
+  "disabled": {
+    "message": "Disabled"
+  },
+  "checking": {
+    "message": "Checking…"
+  },
+  "sourceLabel": {
+    "message": "Source: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "srcManual": {
+    "message": "manual"
+  },
+  "srcAuto": {
+    "message": "automatic"
+  },
+  "srcAutoPrev": {
+    "message": "automatic (previous result)"
+  },
+  "unchanged": {
+    "message": "(unchanged)"
+  },
+  "lblTimezone": {
+    "message": "Time zone"
+  },
+  "lblThisTab": {
+    "message": "This tab"
+  },
+  "tabNoData": {
+    "message": "no data (reload the tab)"
+  },
+  "tabStale": {
+    "message": "old settings – reload"
+  },
+  "tabOk": {
+    "message": "applied ✓"
+  },
+  "tabNoReply": {
+    "message": "page script did not respond"
+  },
+  "tabEmpty": {
+    "message": "error: empty language list"
+  },
+  "tabError": {
+    "message": "error: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "notChecked": {
+    "message": "Not checked yet"
+  },
+  "checkedAt": {
+    "message": "Checked: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "thService": {
+    "message": "Service"
+  },
+  "thCountry": {
+    "message": "Country"
+  },
+  "thInfo": {
+    "message": "IP / info"
+  },
+  "lblEnabled": {
+    "message": "Enabled (all sites)"
+  },
+  "lblSpoofTz": {
+    "message": "Match time zone"
+  },
+  "lblCountry": {
+    "message": "Country:"
+  },
+  "optAuto": {
+    "message": "Automatic (from IP)"
+  },
+  "btnCheck": {
+    "message": "Check now"
+  },
+  "btnReload": {
+    "message": "Reload tab"
+  },
+  "reasonFew": {
+    "message": "Only $P1$ of $P2$ services responded (min. $P3$)",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "reasonDisagree": {
+    "message": "Services disagree: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "reasonDecided": {
+    "message": "$P1$ of $P2$ services reported $P3$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "errNoCountry": {
+    "message": "no country in response"
+  },
+  "errTimeout": {
+    "message": "timeout"
+  },
+  "mullvadYes": {
+    "message": "Mullvad: YES"
+  },
+  "mullvadNo": {
+    "message": "Mullvad: NO"
+  },
+  "trigStart": {
+    "message": "startup"
+  },
+  "trigIp": {
+    "message": "IP changed"
+  },
+  "trigPeriodic": {
+    "message": "periodic"
+  },
+  "trigManual": {
+    "message": "manual"
+  },
+  "tabMismatch": {
+    "message": "NOT applied – page sees $P1$, $P2$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "tabExcluded": {
+    "message": "excluded – nothing changed here"
+  },
+  "lblSiteEnabled": {
+    "message": "Enabled on $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "lblSiteNone": {
+    "message": "Enabled on this site (not available on this page)"
+  },
+  "lblUiLang": {
+    "message": "Interface language:"
+  },
+  "optUiAuto": {
+    "message": "Automatic (browser language)"
+  },
+  "tabGlobalOff": {
+    "message": "switched off for all sites"
+  }
+}

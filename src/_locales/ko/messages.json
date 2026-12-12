@@ -1,0 +1,198 @@
+{
+  "extName": {
+    "message": "IP Lang Switcher"
+  },
+  "extDescription": {
+    "message": "Accept-Language, navigator.language(s), Intl 및 (선택 사항) 시간대를 여러 서비스로 확인한 현재 IP 주소의 국가에 맞춥니다. 브라우저 인터페이스 언어는 바뀌지 않습니다."
+  },
+  "noResult": {
+    "message": "결과 없음"
+  },
+  "disabled": {
+    "message": "사용 안 함"
+  },
+  "checking": {
+    "message": "확인 중…"
+  },
+  "sourceLabel": {
+    "message": "출처: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "srcManual": {
+    "message": "수동"
+  },
+  "srcAuto": {
+    "message": "자동"
+  },
+  "srcAutoPrev": {
+    "message": "자동 (이전 결과)"
+  },
+  "unchanged": {
+    "message": "(변경 없음)"
+  },
+  "lblTimezone": {
+    "message": "시간대"
+  },
+  "lblThisTab": {
+    "message": "이 탭"
+  },
+  "tabNoData": {
+    "message": "데이터 없음 (탭을 새로 고치세요)"
+  },
+  "tabStale": {
+    "message": "이전 설정 – 새로 고치세요"
+  },
+  "tabOk": {
+    "message": "적용됨 ✓"
+  },
+  "tabNoReply": {
+    "message": "페이지 스크립트가 응답하지 않음"
+  },
+  "tabEmpty": {
+    "message": "오류: 언어 목록이 비어 있음"
+  },
+  "tabError": {
+    "message": "오류: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "notChecked": {
+    "message": "아직 확인하지 않음"
+  },
+  "checkedAt": {
+    "message": "확인 시각: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "thService": {
+    "message": "서비스"
+  },
+  "thCountry": {
+    "message": "국가"
+  },
+  "thInfo": {
+    "message": "IP / 정보"
+  },
+  "lblEnabled": {
+    "message": "사용 (모든 사이트)"
+  },
+  "lblSpoofTz": {
+    "message": "시간대 맞추기"
+  },
+  "lblCountry": {
+    "message": "국가:"
+  },
+  "optAuto": {
+    "message": "자동 (IP 기준)"
+  },
+  "btnCheck": {
+    "message": "지금 확인"
+  },
+  "btnReload": {
+    "message": "탭 새로 고침"
+  },
+  "reasonFew": {
+    "message": "$P2$개 중 $P1$개 서비스만 응답함 (최소 $P3$개)",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "reasonDisagree": {
+    "message": "서비스 결과가 일치하지 않음: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "reasonDecided": {
+    "message": "$P2$개 서비스 중 $P1$개가 $P3$(으)로 판정",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "errNoCountry": {
+    "message": "응답에 국가 정보 없음"
+  },
+  "errTimeout": {
+    "message": "시간 초과"
+  },
+  "mullvadYes": {
+    "message": "Mullvad: 예"
+  },
+  "mullvadNo": {
+    "message": "Mullvad: 아니요"
+  },
+  "trigStart": {
+    "message": "시작"
+  },
+  "trigIp": {
+    "message": "IP 변경"
+  },
+  "trigPeriodic": {
+    "message": "주기적"
+  },
+  "trigManual": {
+    "message": "수동"
+  },
+  "tabMismatch": {
+    "message": "적용되지 않음 – 페이지에서 보이는 값: $P1$, $P2$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "tabExcluded": {
+    "message": "제외됨 – 여기서는 아무것도 변경하지 않음"
+  },
+  "lblSiteEnabled": {
+    "message": "$P1$에서 사용",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "lblSiteNone": {
+    "message": "이 사이트에서 사용 (이 페이지에서는 사용할 수 없음)"
+  },
+  "lblUiLang": {
+    "message": "인터페이스 언어:"
+  },
+  "optUiAuto": {
+    "message": "자동 (브라우저 언어)"
+  },
+  "tabGlobalOff": {
+    "message": "모든 사이트에서 사용 안 함"
+  }
+}

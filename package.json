@@ -1,0 +1,17 @@
+{
+  "name": "ip-lang-switcher",
+  "version": "1.2.1",
+  "private": true,
+  "description": "Firefox extension: language and time zone that match the country of your current IP.",
+  "license": "GPL-3.0-or-later",
+  "scripts": {
+    "lint": "web-ext lint -s src",
+    "test": "node test/test.js",
+    "test:tz": "bash test/cmp.sh",
+    "start": "web-ext run -s src",
+    "build": "web-ext build -s src -a web-ext-artifacts --overwrite-dest"
+  },
+  "devDependencies": {
+    "web-ext": "^10.0.0"
+  }
+}

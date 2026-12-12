@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <div id="flag">🌐</div>
+    <div>
+      <div id="country">…</div>
+      <div id="source" class="muted"></div>
+    </div>
+  </header>
+
+  <section>
+    <div class="row"><span class="k">Accept-Language</span><code id="header">–</code></div>
+    <div class="row"><span class="k">navigator.languages</span><code id="langs">–</code></div>
+    <div class="row"><span class="k" data-i18n="lblTimezone"></span><code id="tz">–</code></div>
+    <div class="row"><span class="k" data-i18n="lblThisTab"></span><span id="tab">–</span></div>
+  </section>
+
+  <section>
+    <div id="reason" class="muted"></div>
+    <table id="results"><thead><tr><th data-i18n="thService"></th><th data-i18n="thCountry"></th><th data-i18n="thInfo"></th><th>ms</th></tr></thead><tbody></tbody></table>
+    <div id="time" class="muted"></div>
+  </section>
+
+  <section class="controls">
+    <label><input type="checkbox" id="enabled"> <span data-i18n="lblEnabled"></span></label>
+    <label id="siteRow"><input type="checkbox" id="siteEnabled"> <span id="siteLabel"></span></label>
+    <label><input type="checkbox" id="spoofTz"> <span data-i18n="lblSpoofTz"></span></label>
+    <label class="sel"><span data-i18n="lblCountry"></span> <select id="override"><option value="" data-i18n="optAuto"></option></select></label>
+    <label class="sel"><span data-i18n="lblUiLang"></span> <select id="uiLang">
+      <option value="" data-i18n="optUiAuto"></option>
+      <option value="en">English</option>
+      <option value="pl">Polski</option>
+      <option value="de">Deutsch</option>
+      <option value="fr">Français</option>
+      <option value="es">Español</option>
+      <option value="it">Italiano</option>
+      <option value="pt-BR">Português (Brasil)</option>
+      <option value="ru">Русский</option>
+      <option value="ja">日本語</option>
+      <option value="zh-CN">简体中文</option>
+      <option value="ko">한국어</option>
+    </select></label>
+    <div class="buttons">
+      <button id="check" data-i18n="btnCheck"></button>
+      <button id="reload" data-i18n="btnReload"></button>
+    </div>
+  </section>
+  <script src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,198 @@
+{
+  "extName": {
+    "message": "IP Lang Switcher"
+  },
+  "extDescription": {
+    "message": "Adatta Accept-Language, navigator.language(s), Intl e (facoltativamente) il fuso orario al paese del tuo IP attuale, verificato su più servizi. La lingua dell'interfaccia del browser non cambia."
+  },
+  "noResult": {
+    "message": "Nessun risultato"
+  },
+  "disabled": {
+    "message": "Disattivato"
+  },
+  "checking": {
+    "message": "Verifica in corso…"
+  },
+  "sourceLabel": {
+    "message": "Fonte: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "srcManual": {
+    "message": "manuale"
+  },
+  "srcAuto": {
+    "message": "automatico"
+  },
+  "srcAutoPrev": {
+    "message": "automatico (risultato precedente)"
+  },
+  "unchanged": {
+    "message": "(invariato)"
+  },
+  "lblTimezone": {
+    "message": "Fuso orario"
+  },
+  "lblThisTab": {
+    "message": "Questa scheda"
+  },
+  "tabNoData": {
+    "message": "nessun dato (ricarica la scheda)"
+  },
+  "tabStale": {
+    "message": "impostazioni vecchie – ricarica"
+  },
+  "tabOk": {
+    "message": "applicato ✓"
+  },
+  "tabNoReply": {
+    "message": "lo script della pagina non ha risposto"
+  },
+  "tabEmpty": {
+    "message": "errore: elenco lingue vuoto"
+  },
+  "tabError": {
+    "message": "errore: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "notChecked": {
+    "message": "Non ancora verificato"
+  },
+  "checkedAt": {
+    "message": "Verificato: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "thService": {
+    "message": "Servizio"
+  },
+  "thCountry": {
+    "message": "Paese"
+  },
+  "thInfo": {
+    "message": "IP / info"
+  },
+  "lblEnabled": {
+    "message": "Attivo (tutti i siti)"
+  },
+  "lblSpoofTz": {
+    "message": "Adatta il fuso orario"
+  },
+  "lblCountry": {
+    "message": "Paese:"
+  },
+  "optAuto": {
+    "message": "Automatico (dall'IP)"
+  },
+  "btnCheck": {
+    "message": "Verifica ora"
+  },
+  "btnReload": {
+    "message": "Ricarica scheda"
+  },
+  "reasonFew": {
+    "message": "Hanno risposto solo $P1$ servizi su $P2$ (min. $P3$)",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "reasonDisagree": {
+    "message": "I servizi non concordano: $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "reasonDecided": {
+    "message": "$P1$ servizi su $P2$ indicano $P3$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      },
+      "p3": {
+        "content": "$3"
+      }
+    }
+  },
+  "errNoCountry": {
+    "message": "nessun paese nella risposta"
+  },
+  "errTimeout": {
+    "message": "tempo scaduto"
+  },
+  "mullvadYes": {
+    "message": "Mullvad: SÌ"
+  },
+  "mullvadNo": {
+    "message": "Mullvad: NO"
+  },
+  "trigStart": {
+    "message": "avvio"
+  },
+  "trigIp": {
+    "message": "IP cambiato"
+  },
+  "trigPeriodic": {
+    "message": "periodico"
+  },
+  "trigManual": {
+    "message": "manuale"
+  },
+  "tabMismatch": {
+    "message": "NON applicato – la pagina vede $P1$, $P2$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      },
+      "p2": {
+        "content": "$2"
+      }
+    }
+  },
+  "tabExcluded": {
+    "message": "eccezione – qui non viene cambiato nulla"
+  },
+  "lblSiteEnabled": {
+    "message": "Attivo su $P1$",
+    "placeholders": {
+      "p1": {
+        "content": "$1"
+      }
+    }
+  },
+  "lblSiteNone": {
+    "message": "Attivo su questo sito (non disponibile in questa pagina)"
+  },
+  "lblUiLang": {
+    "message": "Lingua dell'interfaccia:"
+  },
+  "optUiAuto": {
+    "message": "Automatica (lingua del browser)"
+  },
+  "tabGlobalOff": {
+    "message": "disattivato su tutti i siti"
+  }
+}
